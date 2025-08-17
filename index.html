@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>Functions in Array</h1>
+  <script>
+  function sayHello(func)
+  {
+   console.log(" Hello bhai");
+   func();
+  }
+
+  sayHello(()=>{
+    console.log("Hello from the callback function");
+  });
+  function orderPizza(size,quantity)
+  {
+    console.log(`You ordered ${size} Pizza and the quantity is ${quantity}`);
+  }
+  orderPizza("Sm",2);
+  
+function percentageCalculator(obtMarks,TotalMarks)
+{
+  const  percentage = (obtMarks/TotalMarks)*100;
+  return percentage;
+}
+let obtMarks =Number(prompt("Enter the obtained marks"));
+let TotalMarks = Number(prompt("Enter the total marks"));
+ const percentage = percentageCalculator(obtMarks,TotalMarks);
+ alert(`Your percentage is ${percentage}%`);
+
+ // when we pass a function to a function as an argument
+
+ const names =[
+ "Zeeshan",
+ "Ali",
+ "Noukhais",
+ 1,
+ 2,
+ 6,
+ 7,12,
+ false,
+ [12,444]
+ ]
+ names.push(`Ahmad`);
+ console.log(names);
+ names.pop();
+ names.shift();
+ names.unshift(`Abdullah`);
+ console.log(names.indexOf(`Abdullah`));
+console.log(names.includes('Abdullah'));
+console.log(names);
+
+const age =[12,19,15,23,20,21,13];
+age.map((age)=>{
+  if(age >= 18)
+  {
+    console.log(`Your  age:${age} is greater than 18`);
+  }
+  else{
+
+  }
+})
+  </script>
+</body>
+</html>
